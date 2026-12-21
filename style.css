@@ -158,6 +158,48 @@ main {
     width: 100px;
 }
 
-git add .
-git commit -m "fixed the main grid layout"
-git push
+/* git add .
+git commit -m "fixed the header on mobile"
+git push */
+
+
+@media (max-width:768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas: 
+            "header"
+            "main"
+            "sidebar";
+    }
+    .main {
+        grid-template-columns: 1fr;
+    }
+    .aside {
+        flex-direction: row;
+        bottom: 0;
+        position: sticky;
+        top: auto;
+        height: auto;
+        align-self: flex-end;
+        z-index: 10;
+    }
+    nav  {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+    .aside img {
+        display: none;
+    }
+    .container .aside a {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 4px;
+        padding: 8px 4px;
+        font-size: .75rem;
+        text-align: center;
+        align-items: center;
+    }
+}
