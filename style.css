@@ -123,3 +123,33 @@ aside a.active {
     color: rgb(129, 126, 126);
     right: 15.9em;
 }
+main {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    place-items: center;
+    gap: 10px;
+}
+.grid1 {
+    background-color: white;
+    padding: 1.5rem;
+    margin: 20px;
+    border-radius: 12px;
+    border-top: 10px solid #2563eb;
+}
+.grid1 h3 {
+    font-weight: bold;
+    font-size: 20px;
+}
+.bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.bottom-content p {
+    font-size: 40px;
+    font-weight: bold;
+}
+.bottom-content img {
+    width: 100px;
+}
