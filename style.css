@@ -95,3 +95,31 @@ aside a.active {
     color: white;
     background-color: #2563eb;
 }
+
+/* this is the header part */
+.top-bar {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 5px;
+    position: relative;
+}
+.top-bar img {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+}
+.top-bar input {
+    border-radius: 5px;
+    border: 1px solid gray;
+    padding: 3px;
+}
+.top-bar i {
+    color: rgb(129, 126, 126);
+}
+.top-bar .fa-magnifying-glass {
+    position: absolute;
+    color: rgb(129, 126, 126);
+    right: 15.9em;
+}
