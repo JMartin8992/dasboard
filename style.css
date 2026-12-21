@@ -126,8 +126,11 @@ aside a.active {
 main {
     display: grid;
     grid-template-columns: repeat(2,1fr);
-    place-items: center;
-    gap: 10px;
+    /* place-items: center; */
+    gap: 24px;
+    padding: 24px;
+    align-items: stretch;
+    justify-content: stretch;
 }
 .grid1 {
     background-color: white;
@@ -135,6 +138,7 @@ main {
     margin: 20px;
     border-radius: 12px;
     border-top: 10px solid #2563eb;
+    width: 100%;
 }
 .grid1 h3 {
     font-weight: bold;
@@ -153,3 +157,7 @@ main {
 .bottom-content img {
     width: 100px;
 }
+
+git add .
+git commit -m "fixed the main grid layout"
+git push
