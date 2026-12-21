@@ -157,11 +157,18 @@ main {
 .bottom-content img {
     width: 100px;
 }
+.header-logo {
+    display: none;
+}
 
 /* git add .
-git commit -m "fixed the header on mobile"
+git commit -m "fixed the header and added colors to the grid borders"
 git push */
 
+.users      { border-top: 6px solid #2563eb; }
+.sessions   { border-top: 6px solid #f59e0b; }
+.revenue    { border-top: 6px solid #0d9488; }
+.conversion { border-top: 6px solid #8b5cf6; }
 
 @media (max-width:768px) {
     .container {
@@ -201,5 +208,51 @@ git push */
         font-size: .75rem;
         text-align: center;
         align-items: center;
+    }
+    .header-logo {
+        display: block;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        margin-right: auto;
+        object-fit: cover;
+    }
+    .header {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+        padding-left: 8px 16px;
+    }
+    .container .header {
+        padding: 8px 16px;
+    }
+    .top-bar {
+        width: auto;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-left: auto;
+    }
+    .top-bar .fa-magnifying-glass {
+        font-size: 1.1rem;
+        color: white;
+        position: static;
+        margin: 0;
+        color: white;
+
+    }
+    .container .header .top-bar {
+         display: flex;
+         flex: 0 0 auto;
+         width: auto;
+         margin-left: auto;
+         justify-content: flex-end;
+         align-items: center;
+         gap: 14px;
+    }
+    .top-bar input ,
+    .top-bar .fa-bell {
+        display: none;
     }
 }
