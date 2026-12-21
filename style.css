@@ -158,13 +158,8 @@ main {
     width: 100px;
 }
 .header-logo {
-    display: none;
+    display: none
 }
-
-/* git add .
-git commit -m "fixed the header and added colors to the grid borders"
-git push */
-
 .users      { border-top: 6px solid #2563eb; }
 .sessions   { border-top: 6px solid #f59e0b; }
 .revenue    { border-top: 6px solid #0d9488; }
@@ -181,6 +176,11 @@ git push */
     }
     .main {
         grid-template-columns: 1fr;
+        padding: 16px;
+    }
+    .main > div {
+        width: 100%;
+        margin: 0;
     }
     .aside {
         flex-direction: row;
