@@ -14,30 +14,32 @@ body {
     position: relative;  i had tried this too but reverted to grid
     top: 30px;
     background: green;
-}
-.aside {
-    position: relative;
-    width: 100%;
-    background-color: blue;
 } */
 .container {
     /* margin: 0 auto; ths didn't help either */
-    background-color: red;
+    background-color: rgb(4, 3, 48);
     /* width: 100%; this didn't help */
     /* height: 100%; */
     display: grid;
     grid-template-columns: 240px 1fr;
     grid-template-rows: 60px 1fr; 
     grid-template-areas: 
-        "sidebar header"
-        "sidebar main";
-    gap: 12px;
-    padding: 12px;
+    "sidebar header"
+    "sidebar main";
+    gap: 0;
+    padding: 0;
     min-height: 100vh;
 }
-.aside  { grid-area: sidebar; background-color: rgb(40, 125, 182); }
-.header { grid-area: header;  background-color: purple; }
+.aside  { grid-area: sidebar; background-color: rgb(6, 0, 58); }
+.header { grid-area: header;  background-color: rgb(0, 19, 128); }
 .main   { grid-area: main;    background-color: green; }
+.aside {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    background-color: blue;
+} 
 /* main {
     background-color: green;
     grid-column: span 2;
@@ -51,3 +53,45 @@ header {
     background-color: purple;
     grid-column: span 2;
 }  */
+
+/* this is the aside section */
+
+.side-bar {
+    display: flex;
+    flex-direction: column;
+    /* align-items: start; */
+    padding: 15px;
+    gap: 20px;
+}
+.side-bar img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    margin-bottom: 30px;
+}
+ nav {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+nav a {
+    text-decoration: none;
+    color: gray;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+nav a i {
+    margin-right: 10px;
+}
+aside a:hover,
+aside a.active {
+    color: white;
+    background-color: #2563eb;
+}
