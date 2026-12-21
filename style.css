@@ -4,9 +4,6 @@
 
 body {
     margin: 0;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
 }
 /* .header {
     position: relative;
@@ -24,18 +21,24 @@ body {
     background-color: blue;
 } */
 .container {
-    margin: 0 auto;
+    /* margin: 0 auto; ths didn't help either */
     background-color: red;
-    width: 100%;
+    /* width: 100%; this didn't help */
     /* height: 100%; */
     display: grid;
-    grid-template-columns: 1fr 2fr 2fr;
-    /* grid-template-rows: 60px, 1fr; */
-    /* grid-template-areas: side-bar head; */
-    gap: 10px;
-    padding: 20px;
+    grid-template-columns: 240px 1fr;
+    grid-template-rows: 60px 1fr; 
+    grid-template-areas: 
+        "sidebar header"
+        "sidebar main";
+    gap: 12px;
+    padding: 12px;
+    min-height: 100vh;
 }
-main {
+.aside  { grid-area: sidebar; background-color: rgb(40, 125, 182); }
+.header { grid-area: header;  background-color: purple; }
+.main   { grid-area: main;    background-color: green; }
+/* main {
     background-color: green;
     grid-column: span 2;
 }
@@ -47,4 +50,4 @@ aside {
 header {
     background-color: purple;
     grid-column: span 2;
-} 
+}  */
